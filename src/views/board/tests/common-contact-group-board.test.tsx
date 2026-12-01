@@ -287,6 +287,26 @@ describe('Common contact group board', () => {
 			expect(setMemberListEmails).not.toHaveBeenCalled();
 		});
 
+		it('should not add the loader as a member when Enter is pressed after the arrow keys', async () => {
+			getSetupServer().use(
+				http.post(
+					'/service/soap/FullAutocompleteRequest',
+					async () => {
+						await delay('infinite');
+					},
+					{ once: true }
+				)
+			);
+			const setMemberListEmails = vi.fn();
+			const { user } = setupTest(
+				<CommonContactGroupBoard {...buildProps({ setMemberListEmails })} />
+			);
+			await user.type(getContactInput(), 'abc');
+			await screen.findByTestId(TESTID_SELECTORS.dropdownList);
+			await user.keyboard('{ArrowDown}{Enter}');
+			expect(setMemberListEmails).not.toHaveBeenCalled();
+		});
+
 		describe('Error message contact input', () => {
 			it('should render "Invalid address" error message when try to confirm invalid email', async () => {
 				const errorMessage = 'Invalid address';
