@@ -9,7 +9,9 @@ import React from 'react';
 import { faker } from '@faker-js/faker';
 import { act, within } from '@testing-library/react';
 import { first, forEach, last, noop } from 'lodash';
+import { delay, http } from 'msw';
 
+import { getSetupServer } from '@jest-setup';
 import { setupTest, screen } from '@test-setup';
 import { CONTACT_GROUP_NAME_MAX_LENGTH } from 'constants/index';
 import { PALETTE, TESTID_SELECTORS } from 'constants/tests';
@@ -262,6 +264,27 @@ describe('Common contact group board', () => {
 				);
 				expect(setMemberListEmailsMock).toHaveBeenLastCalledWith([]);
 			});
+		});
+
+		it('should not add the loader shown while the search is running as a member', async () => {
+			getSetupServer().use(
+				http.post(
+					'/service/soap/FullAutocompleteRequest',
+					async () => {
+						await delay('infinite');
+					},
+					{ once: true }
+				)
+			);
+			const setMemberListEmails = vi.fn();
+			const { user } = setupTest(
+				<CommonContactGroupBoard {...buildProps({ setMemberListEmails })} />
+			);
+			await user.type(getContactInput(), 'abc');
+			const dropdown = await screen.findByTestId(TESTID_SELECTORS.dropdownList);
+			const loader = await within(dropdown).findByTestId('dropdown-item');
+			await user.click(loader);
+			expect(setMemberListEmails).not.toHaveBeenCalled();
 		});
 
 		describe('Error message contact input', () => {
