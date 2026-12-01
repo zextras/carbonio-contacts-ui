@@ -460,6 +460,22 @@ describe('Contact input', () => {
 		]);
 	});
 
+	it('should add only the suggestion highlighted with the arrow keys when Enter is pressed', async () => {
+		const first = { email: VALID_EMAIL, first: 'First contact', isGroup: false };
+		const second = { email: 'second@example.com', first: 'Second contact', isGroup: false };
+		registerFullAutocompleteHandler([first, second]);
+		const onChange = vi.fn();
+		const { user } = setupTest(
+			<ContactInput defaultValue={[]} orderedAccountIds={[]} onChange={onChange} />
+		);
+		await user.type(screen.getByRole('textbox'), 'cont');
+		await screen.findByText(second.first);
+		await user.keyboard('{ArrowDown}{ArrowDown}{ArrowUp}{Enter}');
+		expect(onChange).toHaveBeenLastCalledWith([
+			expect.objectContaining({ value: expect.objectContaining({ email: first.email }) })
+		]);
+	});
+
 	it('should show the suggestions for the text of a chip when the chip is edited', async () => {
 		registerFullAutocompleteHandler([]);
 		const { user } = setupTest(<TestableContactInput />);
