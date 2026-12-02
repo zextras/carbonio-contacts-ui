@@ -1,3 +1,13 @@
+## 1.27.0 (2026-12-01)
+
+* feat: notify the shell about the content status of the boards ([99c5af5](https://github.com/zextras/carbonio-contacts-ui/commit/99c5af5))
+* chore(deps): update dependency @babel/preset-env to v7.29.14 (#538) ([805b429](https://github.com/zextras/carbonio-contacts-ui/commit/805b429)), closes [#538](https://github.com/zextras/carbonio-contacts-ui/issues/538)
+* chore(deps): update dependency @semantic-release/github to v12.0.11 (#539) ([3236578](https://github.com/zextras/carbonio-contacts-ui/commit/3236578)), closes [#539](https://github.com/zextras/carbonio-contacts-ui/issues/539)
+* chore(deps): update dependency @testing-library/user-event to v14.6.13 (#540) ([1c07ac4](https://github.com/zextras/carbonio-contacts-ui/commit/1c07ac4)), closes [#540](https://github.com/zextras/carbonio-contacts-ui/issues/540)
+* chore(deps): update dependency @types/react to v18.3.32 (#541) ([fdc8da8](https://github.com/zextras/carbonio-contacts-ui/commit/fdc8da8)), closes [#541](https://github.com/zextras/carbonio-contacts-ui/issues/541)
+* chore(deps): update dependency zextras/jenkins-lib-common to v5.5.4 (#537) ([12aff9e](https://github.com/zextras/carbonio-contacts-ui/commit/12aff9e)), closes [#537](https://github.com/zextras/carbonio-contacts-ui/issues/537)
+* chore(deps): update dependency zextras/jenkins-lib-common to v5.5.5 (#542) ([05beeaf](https://github.com/zextras/carbonio-contacts-ui/commit/05beeaf)), closes [#542](https://github.com/zextras/carbonio-contacts-ui/issues/542)
+
 ## <small>1.26.1 (2026-11-19)</small>
 
 * fix(ci): use the fully qualified name of the jq base image ([69e3b38](https://github.com/zextras/carbonio-contacts-ui/commit/69e3b38))
