@@ -1,3 +1,8 @@
+## 1.28.0 (2026-12-02)
+
+* feat(CO-4683): keyboard navigation of recipient suggestions, suggestions on chip edit, typed recipie ([e3e8f44](https://github.com/zextras/carbonio-contacts-ui/commit/e3e8f44)), closes [#534](https://github.com/zextras/carbonio-contacts-ui/issues/534)
+* chore(deps): update dependency zextras/jenkins-lib-common to v5.6.2 (#543) ([9b3bdfd](https://github.com/zextras/carbonio-contacts-ui/commit/9b3bdfd)), closes [#543](https://github.com/zextras/carbonio-contacts-ui/issues/543)
+
 ## 1.27.0 (2026-12-01)
 
 * feat: notify the shell about the content status of the boards ([99c5af5](https://github.com/zextras/carbonio-contacts-ui/commit/99c5af5))
