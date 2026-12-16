@@ -145,8 +145,8 @@ importers:
         specifier: 4.0.16
         version: 4.0.16(vitest@4.0.16(@opentelemetry/api@1.9.1)(@types/node@25.9.1)(jiti@2.7.0)(jsdom@27.4.0)(less@4.6.7)(msw@2.2.7(typescript@5.9.3))(terser@5.48.0))
       '@zextras/carbonio-search-ui':
-        specifier: github:zextras/carbonio-search-ui#v0.1.37
-        version: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/3c099150e22b245738a37eae60b0a4e2d81f01ea(9090a0e7b8bfd464f8a963f992aefacc)
+        specifier: github:zextras/carbonio-search-ui#v0.1.43
+        version: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/c0e5dcd6999b869a8e111405c6644f69242f2f3e(9090a0e7b8bfd464f8a963f992aefacc)
       '@zextras/carbonio-ui-configs':
         specifier: 2.1.1
         version: 2.1.1(@testing-library/dom@10.4.1)(@types/eslint@9.6.1)(typescript@5.9.3)
@@ -2582,9 +2582,9 @@ packages:
       react: ^18.3.1
       react-dom: ^18.3.1
 
-  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/3c099150e22b245738a37eae60b0a4e2d81f01ea':
-    resolution: {tarball: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/3c099150e22b245738a37eae60b0a4e2d81f01ea}
-    version: 0.1.37
+  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/c0e5dcd6999b869a8e111405c6644f69242f2f3e':
+    resolution: {tarball: https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/c0e5dcd6999b869a8e111405c6644f69242f2f3e}
+    version: 0.1.43
     engines: {node: v24, pnpm: '>=10'}
     peerDependencies:
       '@zextras/carbonio-design-system': ^12.0.0
@@ -9910,7 +9910,7 @@ snapshots:
       react-datepicker: 7.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-dom: 18.3.1(react@18.3.1)
 
-  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/3c099150e22b245738a37eae60b0a4e2d81f01ea(9090a0e7b8bfd464f8a963f992aefacc)':
+  '@zextras/carbonio-search-ui@https://codeload.github.com/zextras/carbonio-search-ui/tar.gz/c0e5dcd6999b869a8e111405c6644f69242f2f3e(9090a0e7b8bfd464f8a963f992aefacc)':
     dependencies:
       '@emotion/react': 11.14.0(@types/react@18.3.33)(react@18.3.1)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@18.3.33)(react@18.3.1))(@types/react@18.3.33)(react@18.3.1)
